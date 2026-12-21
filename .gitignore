@@ -1,0 +1,11 @@
+node_modules/
+demo/work/
+state/
+reports/*-report.md
+!reports/sample-report.md
+.env
+*.log
+spec/
+reviews/
+submission/
+lanes.demo.json

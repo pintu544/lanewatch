@@ -1,0 +1,1 @@
+{"lanes":[{"backoffMs":900000,"checkpointFile":"runs/proof/cycles.jsonl","heartbeatLog":"runs/proof/UNATTENDED.log","id":"overnight-agent-run","maxRestarts":3,"pidFile":"runs/proof.pid","resume":["node","src/unattended.mjs","runs/proof"],"resumeLog":"runs/proof-resume.log","staleAfterMs":720000,"targetCheckpoint":76}]}
