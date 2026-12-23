@@ -3,6 +3,7 @@ demo/work/
 state/
 reports/*-report.md
 !reports/sample-report.md
+!reports/demo-lane-report.md
 .env
 *.log
 spec/
